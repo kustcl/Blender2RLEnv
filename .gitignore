@@ -1,0 +1,13 @@
+.venv/
+.harbor*/
+.checks/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.blend[0-9]*
+generated*/
+jobs/
+.env
+preview/
+manifest.json

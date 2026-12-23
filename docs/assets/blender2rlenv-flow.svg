@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 502" width="1200" height="502" role="img" aria-labelledby="title">
+<title id="title">Blender2RLEnv • A scene becomes three Harbor tasks. Each submission is verified in Blender.</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e36"/><stop offset="1" stop-color="#090f20"/></linearGradient>
+ <linearGradient id="front" x2=".3" y2="1"><stop stop-color="#ffae52"/><stop offset="1" stop-color="#fb632e"/></linearGradient>
+ <linearGradient id="side" x2=".2" y2="1"><stop stop-color="#ff7136"/><stop offset="1" stop-color="#a22c35"/></linearGradient>
+ <radialGradient id="orb" cx=".3" cy=".2" r=".85"><stop stop-color="#f9efff"/><stop offset=".48" stop-color="#c38aff"/><stop offset="1" stop-color="#6345ca"/></radialGradient>
+ <linearGradient id="band"><stop stop-color="#153246"/><stop offset="1" stop-color="#103134"/></linearGradient>
+ <pattern id="grid" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 14L28 0L56 14L28 28Z" fill="none" stroke="#364764" stroke-width="1"/></pattern>
+ <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#65e6cb"/></marker>
+ <style>
+ text{fill:#f3f7ff;font-family:'Segoe UI','Microsoft YaHei','Arial',sans-serif;font-size:22px;font-weight:600}
+ .meta{fill:#9cb2cd;font-size:17px;font-weight:400}
+ .cap{fill:#62e5c7;font-size:16px;letter-spacing:2px}
+ .flow{stroke:#65e6cb;stroke-width:2.6;fill:none;marker-end:url(#arr)}
+ .panel{fill:#15243c;stroke:#2d4361;stroke-width:1.5}
+ </style>
+</defs>
+<rect width="1200" height="502" rx="25" fill="url(#bg)"/>
+<text x="38" y="52" style="font-size:32px;font-weight:700">Blender<tspan fill="#ffa35d">2</tspan>RLEnv</text>
+<text x="1160" y="51" text-anchor="end" class="meta">One scene  /  Multiple tasks  /  Reproducible rewards</text>
+<path d="M38 74H1162" stroke="#31415c"/>
+<g transform="translate(38 0)">
+ <text y="111" class="cap">01  /  PARSE SCENE</text>
+ <rect y="132" width="288" height="246" rx="18" class="panel"/>
+ <ellipse cx="144" cy="248" rx="137" ry="59" fill="url(#grid)"/>
+ <path d="M35 230L226 289M242 220L66 298" stroke="#77d9d6" opacity=".5" stroke-dasharray="5 5"/>
+ <path d="M84 216L143 187L202 216L143 246Z" fill="#ffd18a"/>
+ <path d="M84 216L143 246V305L84 275Z" fill="url(#front)"/>
+ <path d="M143 246L202 216V275L143 305Z" fill="url(#side)"/>
+ <path d="M84 216L143 246L202 216M143 246V305" fill="none" stroke="#ffd395" stroke-width="2"/>
+ <path d="M231 173L201 208M57 179L96 207" stroke="#bcd0ed" stroke-dasharray="4 4"/>
+ <g stroke="#ffda8a" fill="none" stroke-width="2.5" transform="translate(53 174)"><circle r="9"/><path d="M0 -21V-13M0 13V21M-21 0H-13M13 0H21M-15 -15L-9 -9M9 9L15 15M-15 15L-9 9M9 -9L15 -15"/></g>
+ <g transform="translate(233 175) rotate(22)" stroke="#70dcff" stroke-width="2.5" fill="none"><rect x="-10" y="-10" width="25" height="20" rx="3"/><path d="M-10 -5L-21 -12V12L-10 5Z"/></g>
+ <text x="144" y="333" text-anchor="middle">sample.blend</text>
+ <text x="144" y="359" text-anchor="middle" class="meta">Objects + spatial relations</text>
+</g>
+<path class="flow" d="M326 255H396"/><path class="flow" d="M360 255V184Q360 168 376 168H396"/><path class="flow" d="M360 255V326Q360 342 376 342H396"/>
+<text x="406" y="111" class="cap">02  /  GENERATE TASKS</text>
+<g transform="translate(406 132)">
+ <rect width="350" height="72" rx="15" class="panel"/>
+ <g transform="translate(38 36)" stroke="#ffad69" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"><path d="M0 -17V17M-17 0H17M-5 -12L0 -17L5 -12M-5 12L0 17L5 12M-12 -5L-17 0L-12 5M12 -5L17 0L12 5"/></g>
+ <text x="75" y="31">Move mesh</text><text class="meta" x="75" y="56">HeroCube   ·   X +1</text>
+ <text x="331" y="30" text-anchor="end" style="font-size:15px;fill:#ffad69">Easy</text>
+</g>
+<g transform="translate(406 219)">
+ <rect width="350" height="72" rx="15" class="panel"/>
+ <g transform="translate(38 36)" stroke="#c5aaff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"><circle r="17" fill="url(#orb)" stroke="none"/><path d="M-10 -6Q-5 -13 2 -12" stroke="white"/></g>
+ <text x="75" y="31">Edit material</text><text class="meta" x="75" y="56">RGBA   +   Roughness</text>
+ <text x="331" y="30" text-anchor="end" style="font-size:15px;fill:#c5aaff">Medium</text>
+</g>
+<g transform="translate(406 306)">
+ <rect width="350" height="72" rx="15" class="panel"/>
+ <g transform="translate(38 36)" stroke="#60dff5" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"><rect x="-17" y="-11" width="24" height="22" rx="4"/><path d="M7 -5L18 -11V11L7 5Z"/></g>
+ <text x="75" y="31">Adjust camera</text><text class="meta" x="75" y="56">Z +1   ·   55 mm</text>
+ <text x="331" y="30" text-anchor="end" style="font-size:15px;fill:#60dff5">Medium</text>
+</g>
+<path d="M756 168H777Q793 168 793 184V326Q793 342 777 342H756" stroke="#65e6cb" stroke-width="2.6" fill="none"/>
+<path class="flow" d="M756 255H827"/>
+<g transform="translate(838 0)">
+ <text y="111" class="cap">03  /  EXPORT TO HARBOR</text>
+ <rect width="324" y="132" height="246" rx="18" class="panel"/>
+ <path d="M26 165Q26 159 32 159H53L61 167H88V202H26Z" fill="#2b9f9e"/>
+ <path d="M26 202L33 173H95L88 202Z" fill="#69ebca"/>
+ <text x="112" y="189">Per task</text>
+ <path d="M28 223H296" stroke="#385069"/>
+ <path d="M31 252l6 6 12 -14" stroke="#65e6cb" stroke-width="3" fill="none"/><text x="65" y="259" style="font-size:20px">Scene + instruction</text>
+<path d="M31 296l6 6 12 -14" stroke="#65e6cb" stroke-width="3" fill="none"/><text x="65" y="303" style="font-size:20px">Oracle solution</text>
+<path d="M31 340l6 6 12 -14" stroke="#65e6cb" stroke-width="3" fill="none"/><text x="65" y="347" style="font-size:20px">Independent verifier</text>
+</g>
+<rect x="38" y="404" width="1124" height="72" rx="17" fill="url(#band)" stroke="#2b575d"/>
+<text x="65" y="448" class="cap">04  /  EVALUATE</text>
+<text x="268" y="448">Agent · bpy</text><path d="M414 440H469" class="flow"/>
+<text x="498" y="448">answer.blend</text><path d="M664 440H719" class="flow"/>
+<text x="748" y="448">Verifier</text><path d="M862 440H917" class="flow"/>
+<text x="947" y="448" style="fill:#79f4cf">Reward  [0, 1]</text>
+</svg>

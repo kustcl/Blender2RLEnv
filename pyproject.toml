@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blender2rlenv"
+version = "0.1.0"
+description = "Generate deterministic Blender RL tasks from a single .blend scene."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+blender2rlenv = "blender2rlenv.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+blender2rlenv = ["runtime.Dockerfile"]

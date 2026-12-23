@@ -1,0 +1,5 @@
+**
+!src/
+!src/blender2rlenv/
+!src/blender2rlenv/*.py
+!src/blender2rlenv/runtime.Dockerfile
